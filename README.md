@@ -1,6 +1,6 @@
 # Đề 1 · Quản lý công việc cá nhân
 
-> **Mã:** DE01 · **Độ khó:** 1/8 · **Vai trò:** 1 (người dùng) · **Nền tảng:** App iOS / Android
+> **Mã:** DE01 · **Độ khó:** 1/8 · **Vai trò:** 1 (người dùng) · **Nền tảng:** App
 
 App giúp một người ghi lại và hoàn thành việc cần làm hằng ngày. Dữ liệu lưu trên máy, không cần tài khoản, dùng offline. Đề gồm 3 tính năng; mỗi tính năng có 1 PRD và 1 SRS riêng.
 
